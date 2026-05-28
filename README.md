@@ -1,276 +1,102 @@
-<h1>TOGA - Cadet Mobile Module</h1>
+# ✈️ TOGA — AIRMAN Cadet Companion
 
-<h3>AIRMAN Aeronautics Advanced Internship Assessment</h3>
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
+[![Riverpod](https://img.shields.io/badge/Riverpod-764ABC?style=for-the-badge&logo=dart&logoColor=white)](https://riverpod.dev)
+[![Clean Architecture](https://img.shields.io/badge/Architecture-Clean-green?style=for-the-badge)](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
 
-<p>
-TOGA is a Flutter-based cadet training companion application built for the AIRMAN Aeronautics internship assessment.
-The app focuses on syllabus tracking, offline note-taking, flight log monitoring, and aviation study workflows
-using a scalable feature-based architecture and offline-first design principles.
-</p>
+**TOGA (Take Off / Go Around)** is a premium, AI-powered aviation companion designed for cadets at **AIRMAN Flight Academy**. This module serves as a primary flight training tool, bridging the gap between theoretical study, flight planning, and real-time progress tracking.
 
-<hr>
+---
 
-<h2>📋 Table of Contents</h2>
+## 🌟 Key Features
 
-<ol>
-  <li>Project Overview</li>
-  <li>Tech Stack</li>
-  <li>State Management Architecture</li>
-  <li>Directory & Folder Structure</li>
-  <li>Setup & Installation Instructions</li>
-  <li>How to Run the Application</li>
-  <li>Testing Suite Execution</li>
-  <li>Mock Data Layer Architecture</li>
-  <li>Local Storage Mechanism</li>
-  <li>API Readiness & Integration Strategy</li>
-  <li>Known Limitations</li>
-  <li>Future Engineering Improvements</li>
-  <li>AI Usage Summary</li>
-</ol>
+### 🔐 Secure & Synchronized Auth
+*   **Reactive Session Management**: Leveraging Riverpod for millisecond-perfect state transitions.
+*   **Session Persistence**: Seamless auto-login using the local credential store.
+*   **Mapped Cadet Profiles**: Dynamic population of cadet data (Academy, Course, Role) directly from the `AuthService`.
 
-<hr>
+### 📊 Intelligent Dashboard
+*   **Real-time Progress Tracking**: Visualize study completion with interactive circular progress indicators.
+*   **Dynamic Logistics**: Stay updated with upcoming flight schedules (Cessna 172 Exercises).
+*   **Logbook Summary**: Quick glance at total hours, solo flights, and dual instruction phases.
 
-<h2>1. Project Overview</h2>
+### 📚 Adaptive Study Module
+*   **Subject-Based Learning**: Deep-dive into Navigation, Meteorology, and Air Law.
+*   **Progress Indicators**: Track mastery levels across different aviation domains.
 
-<p>
-The TOGA Cadet Module delivers a focused set of features tailored for student pilots managing their
-Private Pilot License (PPL) training workflow.
-</p>
+### 📝 Smart Logbook & Notes
+*   **Offline First**: Comprehensive note-taking and flight logging that works without internet access via **Hive**.
+*   **Cloud Sync**: Automatic background synchronization when the network is restored.
 
-<ul>
-  <li><b>Authentication:</b> Mock cadet login flow for local session handling and profile access.</li>
-  <li><b>Dashboard:</b> Displays training progress, flight hours, instructors, and syllabus summaries.</li>
-  <li><b>Syllabus Tracking:</b> Progress monitoring system for aviation theory subjects.</li>
-  <li><b>Aviation AI Interface:</b> Checklist-based study navigation with future AI integration support.</li>
-  <li><b>Offline Study Notes:</b> Offline-first note drafting with simulated synchronization handling.</li>
-  <li><b>Flight Logbook:</b> Flight hours tracker for dual, solo, and cross-country records.</li>
-  <li><b>Notifications & Alerts:</b> Reminder and announcement management system.</li>
-</ul>
+---
 
-<hr>
+## 🏗️ Architecture & Philosophy
 
-<h2>2. Tech Stack</h2>
+The project is built on **Feature-First Layered Architecture**, ensuring high testability and separation of concerns.
 
-<ul>
-  <li><b>Framework:</b> Flutter (Null-Safe)</li>
-  <li><b>Language:</b> Dart</li>
-  <li><b>Platforms:</b> Android & iOS</li>
-  <li><b>State Management:</b> Riverpod</li>
-  <li><b>Local Storage:</b> SharedPreferences</li>
-  <li><b>Architecture:</b> Feature-Based Clean Architecture</li>
-  <li><b>Theme:</b> High-contrast dark UI</li>
-</ul>
-
-<hr>
-
-<h2>3. State Management Architecture</h2>
-
-<p>
-The application uses Riverpod for scalable and reactive state management.
-Business logic is separated from UI components through providers and notifiers.
-Async operations use loading, success, and error states for predictable rendering.
-</p>
-
-<hr>
-
-<h2>4. Directory & Folder Structure</h2>
-
-<pre>
+```text
 lib/
-├── core/
-│   ├── constants/
-│   ├── theme/
-│   ├── errors/
-│   └── network/
-│
-├── features/
-│   ├── auth/
-│   ├── dashboard/
-│   ├── study/
-│   ├── notes/
-│   ├── logbook/
-│   └── notifications/
-│
-└── shared/
-    └── widgets/
-</pre>
+├── core/             # Shared theme, navigation, and global constants
+└── features/         # Domain-driven features
+    ├── auth/         # Login, Session Mapping, AuthService
+    ├── dashboard/    # Reactive UI, Data Visualization
+    ├── logbook/      # Flight logging logic
+    ├── notes/        # Offline-first storage (Hive)
+    └── study/        # Curriculum & Mastery tracking
+```
 
-<hr>
+---
 
-<h2>5. Setup & Installation Instructions</h2>
+## 🚀 Tech Stack
 
-<h4>Clone Repository</h4>
+*   **Platform**: Flutter SDK (Cross-platform Android & iOS)
+*   **State Management**: `flutter_riverpod` (AsyncValue reactive wrappers)
+*   **Navigation**: `go_router` (Declarative routing)
+*   **Persistence**: `hive` (High-performance NoSQL local storage)
+*   **Animations**: `animate_do` & `lottie` for premium micro-interactions
+*   **CI/CD Ready**: Integrated with optimized text and asset pipelines
 
-<pre>
-git clone https://github.com/your-username/airman-toga-flutter-assessment.git
-cd airman-toga-flutter-assessment
-</pre>
+---
 
-<h4>Verify Flutter Installation</h4>
+## 🛠️ Installation & Setup
 
-<pre>
-flutter doctor
-</pre>
+1.  **Clone the Repository**:
+    ```bash
+    git clone https://github.com/madhan175/TOGA.git
+    cd TOGA
+    ```
 
-<h4>Install Dependencies</h4>
+2.  **Install Dependencies**:
+    ```bash
+    flutter pub get
+    ```
 
-<pre>
-flutter pub get
-</pre>
+3.  **Run Build Runner** (if using Freezed/Generated code):
+    ```bash
+    flutter pub run build_runner build --delete-conflicting-outputs
+    ```
 
-<h4>Run Code Generation (Optional)</h4>
+4.  **Launch**:
+    ```bash
+    flutter run
+    ```
 
-<pre>
-flutter pub run build_runner build --delete-conflicting-outputs
-</pre>
+---
 
-<hr>
+## 🧪 Testing
 
-<h2>6. How to Run the Application</h2>
+The codebase maintains strict reliability via focused unit and widget tests:
 
-<h4>Run Application</h4>
+| Test Group | Purpose |
+| :--- | :--- |
+| **Study Logic** | Verifies mastery & status calculations. |
+| **Sync Engine** | Ensures Hive model integrity during network failures. |
+| **Auth Provider** | Validates session mapping and navigation guards. |
 
-<pre>
-flutter run
-</pre>
+---
 
-<h4>Build Release APK</h4>
+## 👨‍💻 Developer
+Developed for the **AIRMAN Aeronautics Production Assessment** by **Madhan175**.
 
-<pre>
-flutter build apk --release
-</pre>
-
-<p>
-Generated APK:
-</p>
-
-<pre>
-build/app/outputs/flutter-apk/app-release.apk
-</pre>
-
-<hr>
-
-<h2>7. Testing Suite Execution</h2>
-
-<pre>
-flutter test
-</pre>
-
-<ul>
-  <li>Syllabus progress calculations</li>
-  <li>Error state validation</li>
-  <li>Model serialization checks</li>
-  <li>Provider state transitions</li>
-  <li>Offline synchronization handling</li>
-</ul>
-
-<hr>
-
-<h2>8. Mock Data Layer Architecture</h2>
-
-<p>
-The application uses a repository-based mock data layer to simulate future backend integration.
-Mock APIs use delayed async responses to test loading and error handling states.
-</p>
-
-<pre>
-POST /auth/login
-GET /study/subjects
-POST /notes/create
-</pre>
-
-<hr>
-
-<h2>9. Local Storage Mechanism</h2>
-
-<ul>
-  <li>Notes are stored locally first</li>
-  <li>Sync attempts run asynchronously</li>
-  <li>Failed sync states remain cached safely</li>
-  <li>Retry flows preserve user data integrity</li>
-</ul>
-
-<hr>
-
-<h2>10. API Readiness & Integration Strategy</h2>
-
-<p>
-The architecture is prepared for future migration to a FastAPI + PostgreSQL backend.
-Repository abstraction allows backend replacement without major UI modifications.
-</p>
-
-<ul>
-  <li>JWT authentication support</li>
-  <li>DTO-based parsing</li>
-  <li>Repository-to-API migration support</li>
-  <li>Request interceptor compatibility</li>
-</ul>
-
-<hr>
-
-<h2>11. Known Limitations</h2>
-
-<ul>
-  <li>Single mock user authentication</li>
-  <li>SharedPreferences not optimized for large structured datasets</li>
-  <li>Background sync is simulated</li>
-  <li>Notifications are locally mocked only</li>
-</ul>
-
-<hr>
-
-<h2>12. Future Engineering Improvements</h2>
-
-<ul>
-  <li>flutter_secure_storage integration</li>
-  <li>Background retry queues using WorkManager</li>
-  <li>GitHub Actions CI/CD pipeline</li>
-  <li>Hive/Isar migration for scalable storage</li>
-  <li>Production FastAPI backend integration</li>
-</ul>
-
-<hr>
-
-<h2>13. AI Usage Summary</h2>
-
-<h4>AI-Assisted Areas</h4>
-
-<ul>
-  <li>Initial project scaffolding</li>
-  <li>README drafting</li>
-  <li>JSON boilerplate generation</li>
-  <li>Mock data generation</li>
-</ul>
-
-<h4>Manual Engineering Work</h4>
-
-<ul>
-  <li>Riverpod state management</li>
-  <li>Authentication routing flow</li>
-  <li>Offline synchronization logic</li>
-  <li>Feature-based architecture</li>
-  <li>UI customization and dashboard layout</li>
-</ul>
-
-<hr>
-
-<h2>Screenshots</h2>
-
-<p>Add screenshots before submission.</p>
-
-<pre>
-assets/screens/dashboard.png
-assets/screens/study.png
-assets/screens/notes.png
-</pre>
-
-<hr>
-
-<h2>Conclusion</h2>
-
-<p>
-TOGA was built with a strong focus on scalable Flutter architecture, offline-first workflows,
-maintainable state management, and production-oriented engineering practices.
-The project demonstrates practical implementation of Riverpod, local caching strategies,
-and clean UI separation suitable for real-world mobile application development.
-</p>
+---
+*Safe Skies. Happy Landings.*
