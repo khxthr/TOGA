@@ -62,7 +62,7 @@ lib/
 
 1.  **Clone the Repository**:
     ```bash
-    git clone https://github.com/khathir9519/TOGA.git
+    git clone https://github.com/khxthr/TOGA.git
     cd TOGA
     ```
 
