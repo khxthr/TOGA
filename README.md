@@ -62,7 +62,7 @@ lib/
 
 1.  **Clone the Repository**:
     ```bash
-    git clone https://github.com/madhan175/TOGA.git
+    git clone https://github.com/khathir9519/TOGA.git
     cd TOGA
     ```
 
@@ -96,7 +96,7 @@ The codebase maintains strict reliability via focused unit and widget tests:
 ---
 
 ## 👨‍💻 Developer
-Developed for the **AIRMAN Aeronautics Production Assessment** by **Madhan175**.
+Developed for the **AIRMAN Aeronautics Production Assessment** by **Khathir R V**.
 
 ---
 *Safe Skies. Happy Landings.*
